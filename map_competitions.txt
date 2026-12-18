@@ -1,0 +1,163 @@
+﻿# ballserver for PES 2017 sider
+# ball-to-competition (tournament) assignment map
+# format: tournament_ID, ball_path, optional_finals_ball_path, optional_winter_ball_path # optional comment, paths are always relative to ball-server folder
+# e.g. 0, My Exhibition Mode Ball,,   -> comma behind ball_path is mandatory, even if you do not specify 3rd or 4th parameter (specific balls for final match or winter match)
+#      39, EPL\My EPL Default Ball,,  -> subfolders are supported too
+#      13, CL\My Regular CL Ball, CL\My CL Ball For Final, CL\My CL Ball For Winter Season   -> another balls will be used in final match or durin winter-season matches
+
+#exhibition
+0, Kipsta UEFA Conference League 25-26, , Puma Stellar Nitro Acceleration EPL 26-27 Hi-Vis     # exhibition: EPL summer ball normally, EPL winter ball in winter
+  									
+#EPL
+39, Puma Stellar Nitro Ultimate EPL 26-27,, Puma Stellar Nitro Acceleration EPL 26-27 Hi-Vis                      # for EPL matches, no finals ball, for EPL winter matches	
+101, Mitre Ultimax Pro Community Shield 26,,                                                                      # for FA Community Shield matches, no finals ball, no winter ball
+84, Mitre Ultimax Pro FA Cup 26-27, Mitre Ultimax Pro FA Cup 26-27, Mitre Ultimax Pro FA Cup 26-27 Hi-Vis         # for FA Cup matches, for the FA Cup final, for FA Cup winter matches									
+
+#EFL
+40, Puma Stellar Nitro Ultimate EFL 26-27,, Puma Stellar Nitro Ultimate EFL 26-27 Hi-Vis  # for EFL matches, no finals ball, for EFL winter matches
+41, Puma Orbita EFL Play-Offs 2025,,	                                                  # for EFL Playoff matches, no finals ball, no winter ball
+
+#LaLiga EA Sports
+43, Puma Stellar Nitro Ultimate LaLiga EA Sports 26-27,, Puma Stellar Nitro Ultimate LaLiga EA Sports 26-27 Hi-Vis       # for La Liga matches, no finals ball, for La Liga winter matches
+85, Adidas Horizonte RFEF, Adidas Horizonte RFEF,	                                                                 # for Copa del Rey matches, for Copa del Rey final, no winter ball
+102, Adidas Horizonte RFEF,, 	                                                                                         # for Supercopa de Espana matches, no finals ball, no winter ball
+
+#LaLiga Hypermotion
+44, Puma Stellar Nitro Ultimate LaLiga Hypermotion 26-27,, Puma Stellar Nitro Ultimate LaLiga Hypermotion 26-27 Hi-Vis    # for La Liga 2 matches, no finals ball, for La Liga 2 winter matches
+45, Puma Stellar Nitro Ultimate LaLiga Hypermotion 26-27,,                                                                # for La Liga 2 Playoff matches, no finals ball, no winter ball
+
+#Serie A
+47, Puma Stellar Nitro Ultimate Serie A 26-27,, Puma Stellar Nitro Acceleration Serie A 26-27 Hi-Vis 	                        # for Serie A matches, no finals ball, for Serie A winter matches
+86, Puma Stellar Nitro Ultimate Serie A 26-27,, Puma Stellar Nitro Acceleration Serie A 26-27 Hi-Vis                            # for Coppa Italia matches, no finals ball, for Coppa Italia winter matches
+104, Puma Stellar Nitro Ultimate Serie A 26-27,, 	                                                                        # for Supercoppa Italiana matches, no finals ball, no winter ball
+
+#Serie B
+48, Kappa Kombat Serie BKT 26-27,, Kappa Kombat Serie BKT 24-25 Winter                    # for Serie B matches, no finals ball, for Serie B winter matches
+49, Kappa Kombat Serie BKT 26-27,, Kappa Kombat Serie BKT 24-25 Winter                    # for Serie B Playoff matches, no finals ball, for Serie B Playoff winter matches
+
+#Ligue1
+51, Kipsta Decathlon Ligue 1 26-27,, Kipsta Decathlon Ligue 1 Winter 26-27                # for Ligue 1 Phase 1 matches, no finals ball, for Ligue 1 winter matches
+87, Nike Flight OMB 24-25,, Nike Flight OMB 24-25 Hi-Vis                                  # for Coupe de France matches, no finals ball, for Coupe de France winter matches
+103, Kipsta Decathlon Trophée des Champions 2026,,                                        # for Trophée des Champions matches, no finals ball, no winter ball
+
+#Ligue 2
+52, Kipsta Decathlon Ligue 2 26-27,, Kipsta Decathlon Ligue 2 Winter 26-27                # for Ligue 2 Phase 1 matches, no finals ball, for Ligue 2 winter matches
+
+#Liga Portugal
+54, Puma Stellar Nitro Ultimate Liga Portugal 26-27,, Puma Orbita Liga Portugal 24-25 Hi Vis 	          # for Liga Portugal Betclic matches, no finals ball, for Liga Portugal Betclic winter matches
+89, Puma Stellar Nitro Ultimate Liga Portugal 26-27,, Puma Orbita Liga Portugal 24-25 Hi Vis              # for Taça de Portugal matches, no finals ball, for Taça de Portugal winter matches
+106, Nike Flight OMB 24-25,,                                                                              # for Portuguese Super Cup matches, no finals ball, no winter ball
+
+#Primera División de Chile
+64, Molten FG5000 Campeonato Chileno,,    	                                          # for Campeonato Scotiabank matches, no finals ball, no winter ball
+65, Molten FG5000 Campeonato Chileno,,    	                                          # for Campeonato Scotiabank matches, no finals ball, no winter ball
+96, Molten FG5000 Campeonato Chileno,,     	                                          # for Copa Chile matches, no finals ball, no winter ball
+
+#Superliga Argentina
+60, Adidas Argentum Gambeta,,     	                                                  # for Superliga Argentina matches, no finals ball, no winter ball
+95, Adidas Argentum Gambeta,,     	                                                  # for Copa Argentina matches, no finals ball, no winter ball
+107, Adidas Argentum Gambeta,,     	                                                  # for Supercopa Argentina matches, no finals ball, no winter ball
+
+#Liga BetPlay Dimayor
+#74, Golty Latir Liga Dimayor 24-25,,                                                     # for the Liga BetPlay Dimayor, no finals ball, no winter ball
+#75, Golty Latir Liga Dimayor 24-25,,                                                     # for the Liga BetPlay Dimayor, no finals ball, no winter ball
+#112, Golty Latir Liga Dimayor Puple-Pink 24-25,,                                         # for the Copa Colombia, no finals ball, no winter ball
+#118, Golty Latir Liga Dimayor Puple-Pink 24-25,,                                         # for the Superliga Colombiana, no finals ball, no winter ball
+
+#Major League Soccer
+74, Adidas MLS Pro 26,,                                                                 # for MLS matches, no finals ball, no winter ball
+75, Adidas MLS Pro 26,,                                                                 # for MLS matches, no finals ball, no winter ball
+112, Adidas MLS Pro 26,,                                                                # for MLS cup matches, no finals ball, no winter ball
+118, Adidas MLS Pro 26,,                                                                # for MLS supercup matches, no finals ball, no winter ball
+
+#Liga MX
+#74, Voit Aereus 40 Pro III,,                                                        # for Liga MX matches, no finals ball, no winter ball
+#75, Voit Aereus 40 Pro III,,                                                        # for Liga MX matches, no finals ball, no winter ball
+#112, Voit Aereus 40 Pro III,,                                                       # for Liga MX matches, no finals ball, no winter ball
+#118, Voit Aereus 40 Pro III,,                                                       # for Copa MX matches, no finals ball, no winter ball
+
+#J League
+77, Adidas Conext Pro J-League 26,,                                                      # for J League matches, no finals ball, no winter ball
+114, Molten 100th Emperor's Cup,,                                                        # for Emperor's Cup matches, no finals ball, no winter ball 
+119, Adidas Conext Pro J-League 26,,                                                     # for Fujifilm Super Cup matches, no finals ball, no winter ball
+
+#Brasileiro Serie A
+57, Nike Control CBF 26,,                                               # for Campeonato Brasileiro Serie A matches, no finals ball, for Campeonato Brasileiro Serie A winter matches
+92, Nike Control CBF 26,,                                               # for Copa do Brasil matches, no finals ball, for Copa do Brasil winter matches
+
+#Bundesliga
+72, Adidas Torfabrik Pro Bundesliga 26-27,, Adidas Torfabrik Pro Winter Bundesliga 26-27     # for Bundesliga matches, no finals ball, for Bundesliga winter matches
+111, Derbystar Brillant APS DFB-Pokal 26-27,,                                                # for DFB Pokal matches, no finals ball, no winter ball
+117, Adidas Torfabrik Pro Franz Beckenbauer Supercup 26,,                                    # for DFL - Supercup matches, no finals ball, no winter ball
+
+#Eridivisie
+53, Derbystar Brillant APS Eredivisie 26-27,,                                                   # for Eredivisie matches, no finals ball, no winter ball
+88, Nike Flight OMB 24-25,, Nike Flight OMB 24-25 Hi-Vis                                        # for KNBV Beker matches, no finals ball, for KNBV Beker winter matches
+105, Nike Flight OMB 24-25,,                                                                    # for the Johan Cruyff Shield, no finals ball, no winter ball
+
+#UCL
+1, Adidas UEFA Champions League Pro 26-27,, Adidas UEFA Champions League Pro 26-27 Hi-Vis                                              # for CL Exhibition matches, no finals ball, for CL winter matches
+11, Adidas UEFA Champions League Pro 26-27,, Adidas UEFA Champions League Pro 26-27 Hi-Vis                                             # for CL Playoff matches, no finals ball, for CL winter matches
+12, Adidas UEFA Champions League Pro 26-27,, Adidas UEFA Champions League Pro 26-27 Hi-Vis                                             # for CL Group matches, no finals ball, for CL winter matches
+13, Adidas UEFA Champions League Pro 26-27, UEFA Champions League Finale Budapest 26, Adidas UEFA Champions League Pro 26-27 Hi-Vis    # for CL KO matches, for CL Final, for CL KO winter matches
+
+#UEL
+2, Kipsta UEFA Europa League 26-27,, Kipsta UEFA Europa League Winter 26-27                                                # for EL Exhibition matches, no final ball, for EL Group winter matches
+19, Kipsta UEFA Europa League 26-27,, Kipsta UEFA Europa League Winter 26-27                                               # for EL Group matches, no final ball, for EL Group winter matches
+20, Kipsta UEFA Europa League 26-27, Kipsta UEFA Europa League 26-27, Kipsta UEFA Europa League Winter 26-27               # for EL Knockout matches, for EL Final , for EL Knockout winter matches
+
+#UECL
+83, Kipsta UEFA Conference League 26-27,, Kipsta UEFA Conference League Winter 26-27                                                  # for UECL Group matches, no final ball, for UECL Group winter matches
+154, Kipsta UEFA Conference League 26-27,, Kipsta UEFA Conference League Winter 26-27                                                 # for UECL Group matches, no final ball, for UECL Group winter matches
+155, Kipsta UEFA Conference League 26-27, Kipsta UEFA Conference League 26-27, Kipsta UEFA Conference League Winter 26-27             # for UECL Knockout matches, for UECL Final , for UECL Knockout winter matches
+
+#USC
+21, Adidas Conext Pro UEFA Supercup 26,,                                                    # for UEFA Super Cup, no finals ball, no winter ball
+
+#Copa Lib
+23, Puma Cumbre Copa Libertadores 2025,,     	                                            # for Copa Libertadores Qualifying matches, no finals ball, no winter ball
+24, Puma Cumbre Copa Libertadores 2025,,     	                                            # for Copa Libertadores Group matches, no finals ball, no winter ball
+25, Puma Cumbre Copa Libertadores 2025, Puma Cumbre Copa Libertadores 2025 Final,     	    # for Copa Libertadores Knockout matches, for Copa Libertadores final, no winter ball
+
+#Copa America
+145, Puma Cumbre Copa America 2024,Puma Cumbre Copa America 2024 Final,     	            # for Copa America Group matches, for Copa America final, no winter ball
+
+#AFC Asian Cup
+142, Kelme AFC Asian Cup,,                                                                  # for the AFC Asian Cup Group matches, no finals ball, no winter ball
+143, Kelme AFC Asian Cup, Kelme AFC Asian Cup Final,                                        # for the AFC Asian Cup Knockout matches, for the AFC Asian Cup final, no winter ball
+
+#Fifa World Club Cup
+120, Adidas 2025 FCWC, Adidas 2025 FCWC Final,                                              # for Fifa Club World Cup matches, for Fifa Club World Cup Final, no winter ball
+
+#Fifa WC
+134, Adidas Trionda WC 2026,, Adidas Trionda WC 2026 Winter                                                       # for Fifa World Cup matches, no finals ball, for Fifa World Cup winter matches
+135, Adidas Trionda WC 2026, Adidas Trionda WC 2026, Adidas Trionda WC 2026 Winter                                # for Fifa World Cup Knockout matches, for Fifa World Cup Final, for Fifa World Cup Knockout winter matches
+
+#Fifa WC Qualifiers Asia
+129, Nike Flight OMB 24-25,, Nike Flight OMB 24-25 Hi-Vis                                   # for Fifa WC Qualifiers Asia, no finals ball, for Fifa WC Qualifiers Asia winter matches
+
+#Fifa WC Qualifiers SA
+124, Nike Flight OMB 24-25,, Nike Flight OMB 24-25 Hi-Vis                                   # for Fifa WC Qualifiers SA, no finals ball, for Fifa WC Qualifiers SA winter matches
+
+#Fifa WC Qualifiers Africa
+123, Neo Precision VCS CAF,,                                                                # for Fifa WC Qualifiers Africa, no finals ball, no winter ball
+
+#Fifa WC Qualifiers Europe
+122, Adidas Oceaunz European Qualifiers,, Adidas Oceaunz European Qualifiers Winter         # for Fifa WC Qualifiers Europe, no finals ball, for Fifa WC Qualifiers Europe winter
+
+#Uefa Euro
+138, Adidas Fussballliebe Euro 2024,, Adidas Fussballliebe Euro 2024 Winter                                        # for UEFA Euro Group Stage matches, no finals ball, for UEFA Euro Winter matches
+139, Adidas Fussballliebe Euro 2024, Adidas Fussballliebe Euro 2024 Final, Adidas Fussballliebe Euro 2024 Winter   # for UEFA Euro Knockout matches, for UEFA Euro Final, for UEFA Euro Winter matches
+
+#AFC CL
+5, Kelme ACL Elite,,                                                                     # for AFC Champions League Exhibition matches, no finals ball, no winter ball
+32, Kelme ACL Elite,,                                                                    # for AFC Champions League Group Stage matches, no finals ball, no winter ball
+33, Kelme ACL Elite,,                                                                    # for AFC Champions League Knockout Stage matches, no finals ball, no winter ball
+
+#Africa Cup of Nations
+144, Puma Orbita AFCON 2025,,                                                            # for the Africa Cup of Nations, no finals ball, no winter ball
+
+#ML Testimonial
+37, Adidas x Captain Tsubasa ML Testimonial,,                                            # for ML Testimonial matches, no finals ball, no winter ball
+
+
