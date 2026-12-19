@@ -1,6 +1,6 @@
 # PES 2017 BALL SELECTOR
 This program (written in pyton) is for choosing different balls which you canot choose through game setting from sider.
-This is alpha version and can still have some improvements.
+This is alpha version and can still need some improvements.
 
 
 ## Features
