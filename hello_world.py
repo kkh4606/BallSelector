@@ -16,14 +16,9 @@ class Buttons(QtWidgets.QPushButton):
 
         self.seen = 1
 
-
-
         self.layout = QtWidgets.QHBoxLayout()
-
         self.layout.addWidget(self.prev_btn)
         self.layout.addWidget(self.next_btn)
-
-
 
         self.prev_btn.clicked.connect(self.get_prev_ball)
         self.next_btn.clicked.connect(self.get_next_ball)
@@ -48,11 +43,6 @@ class Buttons(QtWidgets.QPushButton):
             self.parent.ball_label.setText(f'{self.seen}/{len(self.parent.balls)}')
 
 
-
-
-
-
-
     def get_prev_ball(self):
 
         current_index = self.parent.balls.index(self.parent.selected_ball.text())
@@ -68,13 +58,6 @@ class Buttons(QtWidgets.QPushButton):
 
             self.seen -= 1
             self.parent.ball_label.setText(f'{self.seen}/{len(self.parent.balls)}')
-
-
-
-
-
-
-
 
 
 class MyWidget(QtWidgets.QWidget):
@@ -101,12 +84,6 @@ class MyWidget(QtWidgets.QWidget):
         self.layout.addWidget(self.ball_label)
         self.layout.addWidget(self.selected_ball)
         self.layout.addLayout(self.buttons.layout)
-
-
-
-
-
-
 
 
 if __name__ == "__main__":
