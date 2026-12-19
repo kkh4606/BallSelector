@@ -2,9 +2,10 @@ import sys
 from PySide6 import QtCore, QtWidgets, QtGui
 from pathlib import Path
 
+root = Path().cwd() / 'SIDER\content\FDogg_BallServer'
+
 def get_balls():
-    path = Path(r'E:\GAMES\Famous Dogg Base Game\SIDER\content\FDogg_BallServer')
-    return [ball.stem for ball in path.iterdir() if ball.is_dir()]
+    return [ball.stem for ball in root.iterdir() if ball.is_dir()]
 
 
 class Buttons(QtWidgets.QPushButton):
@@ -63,11 +64,9 @@ class Buttons(QtWidgets.QPushButton):
 class MyWidget(QtWidgets.QWidget):
     def __init__(self):
         super().__init__()
-
-        self.map = Path(r'E:\GAMES\Famous Dogg Base Game\SIDER\content\FDogg_BallServer\map_competitions.txt')
+        self.map = root / 'map_competitions.txt'
 
         self.balls = get_balls()
-        print(self.balls[0])
         self.buttons = Buttons(self)
 
 
@@ -77,7 +76,7 @@ class MyWidget(QtWidgets.QWidget):
         self.ball_label = QtWidgets.QLabel(f'{self.buttons.seen}/{len(self.balls)}', alignment=QtCore.Qt.AlignTop)
 
         self.ball_font = self.selected_ball.font()
-        self.ball_font.setPointSize(20)
+        self.ball_font.setPointSize(14)
         self.selected_ball.setFont(self.ball_font)
 
         self.layout = QtWidgets.QVBoxLayout(self)
@@ -90,7 +89,7 @@ if __name__ == "__main__":
     app = QtWidgets.QApplication([])
 
     widget = MyWidget()
-    widget.resize(800, 600)
+    widget.resize(500, 100)
     widget.show()
 
     sys.exit(app.exec())
