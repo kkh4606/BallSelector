@@ -8,6 +8,15 @@ def get_balls():
     return [ball.stem for ball in path.iterdir() if ball.is_dir()]
 
 
+def write_map(text, map, current_index, update_index, balls):
+
+    new_text = text.replace(balls[current_index], balls[update_index], 1 )
+
+    map.write_text(new_text)
+
+
+
+
 class Buttons(QtWidgets.QPushButton):
     def __init__(self,parent):
         super().__init__()
@@ -21,49 +30,41 @@ class Buttons(QtWidgets.QPushButton):
         self.layout.addWidget(self.prev_btn)
         self.layout.addWidget(self.next_btn)
 
-        self.prev_btn.clicked.connect(self.get_prev_ball)
-        self.next_btn.clicked.connect(self.get_next_ball)
+        self.prev_btn.clicked.connect(lambda :self.get_ball('prev'))
+        self.next_btn.clicked.connect(lambda :self.get_ball('next'))
 
 
-
-
-    def get_next_ball(self):
-
+    def get_ball(self, state):
         current_index = self.parent.balls.index(self.parent.selected_ball.text())
-        if current_index < len(self.parent.balls) - 1:
-            text = self.parent.map.read_text()
-            new_text = text.replace(self.parent.balls[current_index], self.parent.balls[current_index +1], 1)
-            print(new_text)
-            self.parent.map.write_text(new_text)
 
-            current_index += 1
+        if state == 'next':
+            if current_index < len(self.parent.balls) - 1:
+                text = self.parent.map.read_text()
+                write_map(text,self.parent.map,current_index, current_index + 1, self.parent.balls)
+                current_index += 1
 
-
-            self.parent.selected_ball.setText(self.parent.balls[current_index])
-            self.seen += 1
-            self.parent.ball_label.setText(f'{self.seen}/{len(self.parent.balls)}')
+                self.parent.selected_ball.setText(self.parent.balls[current_index])
+                self.seen += 1
+                self.parent.ball_label.setText(f'{self.seen}/{len(self.parent.balls)}')
 
 
-    def get_prev_ball(self):
+        elif state == 'prev':
+            if current_index > 0:
+                text = self.parent.map.read_text()
+                write_map(text, self.parent.map, current_index, current_index - 1, self.parent.balls)
 
-        current_index = self.parent.balls.index(self.parent.selected_ball.text())
-        if current_index > 0:
-            text = self.parent.map.read_text()
-            new_text = text.replace(self.parent.balls[current_index], self.parent.balls[current_index - 1], 1)
+                current_index -= 1
 
-            self.parent.map.write_text(new_text)
-
-            current_index -= 1
-
-            self.parent.selected_ball.setText(self.parent.balls[current_index])
-
-            self.seen -= 1
-            self.parent.ball_label.setText(f'{self.seen}/{len(self.parent.balls)}')
+                self.parent.selected_ball.setText(self.parent.balls[current_index])
+                self.seen -= 1
+                self.parent.ball_label.setText(f'{self.seen}/{len(self.parent.balls)}')
 
 
 class MyWidget(QtWidgets.QWidget):
     def __init__(self):
         super().__init__()
+
+        self.setWindowTitle('BallSelector')
 
         self.map =Path.cwd() / 'SIDER\content\FDogg_BallServer\map_competitions.txt'
 
@@ -91,7 +92,7 @@ if __name__ == "__main__":
     app = QtWidgets.QApplication([])
 
     widget = MyWidget()
-    widget.resize(800, 600)
+    widget.resize(400, 100)
     widget.show()
 
     sys.exit(app.exec())
