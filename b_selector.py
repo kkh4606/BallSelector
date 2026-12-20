@@ -6,7 +6,7 @@ from ball_selector_ui import Ui_MainWindow
 
 def get_balls():
 
-    path = Path(r'E:\GAMES\Famous Dogg Base Game\SIDER\content\FDogg_BallServer')
+    path = Path.cwd() / r'SIDER\content\FDogg_BallServer'
     return [ball.stem for ball in path.iterdir() if ball.is_dir()]
 
 
@@ -17,17 +17,13 @@ def write_map(text, map, current_index, update_index, balls):
     map.write_text(new_text)
 
 
-
-
-
-
 class BallSelector(QMainWindow, Ui_MainWindow):
     def __init__(self):
         super().__init__()
         self.setupUi(self)
         self.setWindowTitle('BallSelector')
 
-        self.map = Path.cwd() / 'map_competitions.txt'
+        self.map = Path.cwd() / r'SIDER\content\FDogg_BallServer\map_competitions.txt'
         self.balls = get_balls()
         self.seen = 1
 
