@@ -3,7 +3,8 @@ from PySide6 import QtCore, QtWidgets, QtGui
 from pathlib import Path
 
 def get_balls():
-    path = Path(r'E:\GAMES\Famous Dogg Base Game\SIDER\content\FDogg_BallServer')
+
+    path = Path.cwd() / r'SIDER\content\FDogg_BallServer'
     return [ball.stem for ball in path.iterdir() if ball.is_dir()]
 
 
@@ -32,7 +33,7 @@ class Buttons(QtWidgets.QPushButton):
         if current_index < len(self.parent.balls) - 1:
             text = self.parent.map.read_text()
             new_text = text.replace(self.parent.balls[current_index], self.parent.balls[current_index +1], 1)
-
+            print(new_text)
             self.parent.map.write_text(new_text)
 
             current_index += 1
@@ -64,7 +65,7 @@ class MyWidget(QtWidgets.QWidget):
     def __init__(self):
         super().__init__()
 
-        self.map = Path(r'E:\GAMES\Famous Dogg Base Game\SIDER\content\FDogg_BallServer\map_competitions.txt')
+        self.map =Path.cwd() / 'SIDER\content\FDogg_BallServer\map_competitions.txt'
 
         self.balls = get_balls()
         print(self.balls[0])
