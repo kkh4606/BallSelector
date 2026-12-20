@@ -6,11 +6,11 @@
 #      13, CL\My Regular CL Ball, CL\My CL Ball For Final, CL\My CL Ball For Winter Season   -> another balls will be used in final match or durin winter-season matches
 
 #exhibition
-0, Kipsta UEFA Conference League 25-26, , Puma Stellar Nitro Acceleration EPL 26-27 Hi-Vis     # exhibition: EPL summer ball normally, EPL winter ball in winter
+0, Puma Stellar Nitro Ultimate Liga Portugal 26-27, , Puma Stellar Nitro Acceleration EPL 26-27 Hi-Vis     # exhibition: EPL summer ball normally, EPL winter ball in winter
   									
 #EPL
 39, Puma Stellar Nitro Ultimate EPL 26-27,, Puma Stellar Nitro Acceleration EPL 26-27 Hi-Vis                      # for EPL matches, no finals ball, for EPL winter matches	
-101, Mitre Ultimax Pro Community Shield 26,,                                                                      # for FA Community Shield matches, no finals ball, no winter ball
+101, Nike Flight CBF 23-24,,                                                                      # for FA Community Shield matches, no finals ball, no winter ball
 84, Mitre Ultimax Pro FA Cup 26-27, Mitre Ultimax Pro FA Cup 26-27, Mitre Ultimax Pro FA Cup 26-27 Hi-Vis         # for FA Cup matches, for the FA Cup final, for FA Cup winter matches									
 
 #EFL
@@ -19,8 +19,8 @@
 
 #LaLiga EA Sports
 43, Puma Stellar Nitro Ultimate LaLiga EA Sports 26-27,, Puma Stellar Nitro Ultimate LaLiga EA Sports 26-27 Hi-Vis       # for La Liga matches, no finals ball, for La Liga winter matches
-85, Adidas Horizonte RFEF, Adidas Horizonte RFEF,	                                                                 # for Copa del Rey matches, for Copa del Rey final, no winter ball
-102, Adidas Horizonte RFEF,, 	                                                                                         # for Supercopa de Espana matches, no finals ball, no winter ball
+85, Mitre Ultimax Pro Community Shield 26, Kipsta UEFA Conference League 25-26,	                                                                 # for Copa del Rey matches, for Copa del Rey final, no winter ball
+102, Adidas Trionda Club Germany,, 	                                                                                         # for Supercopa de Espana matches, no finals ball, no winter ball
 
 #LaLiga Hypermotion
 44, Puma Stellar Nitro Ultimate LaLiga Hypermotion 26-27,, Puma Stellar Nitro Ultimate LaLiga Hypermotion 26-27 Hi-Vis    # for La Liga 2 matches, no finals ball, for La Liga 2 winter matches
@@ -54,9 +54,9 @@
 96, Molten FG5000 Campeonato Chileno,,     	                                          # for Copa Chile matches, no finals ball, no winter ball
 
 #Superliga Argentina
-60, Adidas Argentum Gambeta,,     	                                                  # for Superliga Argentina matches, no finals ball, no winter ball
-95, Adidas Argentum Gambeta,,     	                                                  # for Copa Argentina matches, no finals ball, no winter ball
-107, Adidas Argentum Gambeta,,     	                                                  # for Supercopa Argentina matches, no finals ball, no winter ball
+60, Adidas Horizonte RFEF,,     	                                                  # for Superliga Argentina matches, no finals ball, no winter ball
+95, Adidas Horizonte RFEF,,     	                                                  # for Copa Argentina matches, no finals ball, no winter ball
+107, Adidas Horizonte RFEF,,     	                                                  # for Supercopa Argentina matches, no finals ball, no winter ball
 
 #Liga BetPlay Dimayor
 #74, Golty Latir Liga Dimayor 24-25,,                                                     # for the Liga BetPlay Dimayor, no finals ball, no winter ball
@@ -127,7 +127,7 @@
 143, Kelme AFC Asian Cup, Kelme AFC Asian Cup Final,                                        # for the AFC Asian Cup Knockout matches, for the AFC Asian Cup final, no winter ball
 
 #Fifa World Club Cup
-120, Adidas 2025 FCWC, Adidas 2025 FCWC Final,                                              # for Fifa Club World Cup matches, for Fifa Club World Cup Final, no winter ball
+120, Adidas Argentum Gambeta, Adidas Argentum Gambeta Final,                                              # for Fifa Club World Cup matches, for Fifa Club World Cup Final, no winter ball
 
 #Fifa WC
 134, Adidas Trionda WC 2026,, Adidas Trionda WC 2026 Winter                                                       # for Fifa World Cup matches, no finals ball, for Fifa World Cup winter matches
