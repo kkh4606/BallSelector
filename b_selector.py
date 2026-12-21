@@ -5,7 +5,7 @@ from ball_selector_ui import Ui_MainWindow
 import json
 
 def get_balls():
-    path = Path(r'E:\GAMES\Famous Dogg Base Game\SIDER\content\FDogg_BallServer')
+    path = Path.cwd() / r'SIDER\content\FDogg_BallServer'
 
     return [ball.stem for ball in path.iterdir() if ball.is_dir()]
 
@@ -31,7 +31,7 @@ class BallSelector(QMainWindow, Ui_MainWindow):
         self.setWindowTitle('BallSelector')
 
 
-        self.map = Path(r'E:\GAMES\Famous Dogg Base Game\SIDER\content\FDogg_BallServer\map_competitions.txt')
+        self.map = Path.cwd() / 'SIDER\content\FDogg_BallServer\map_competitions.txt'
 
 
 
