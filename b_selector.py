@@ -5,10 +5,7 @@ from ball_selector_ui import Ui_MainWindow
 import json
 
 def get_balls():
-    path = Path.cwd() / r'\SIDER\content\FDogg_BallServer'
-
-    if not path.exists():
-        return ['FDogg_BallServer not found.Be sure you place the files in the same directory.']
+    path = Path(r'E:\GAMES\Famous Dogg Base Game\SIDER\content\FDogg_BallServer')
 
     return [ball.stem for ball in path.iterdir() if ball.is_dir()]
 
@@ -21,7 +18,7 @@ def write_map(text, map, current_index, update_index, balls):
     map.write_text(new_text)
 
 
-def settings(path):
+def get_settings(path):
     return json.loads(path.read_text())
 
 
@@ -33,9 +30,8 @@ class BallSelector(QMainWindow, Ui_MainWindow):
         self.setupUi(self)
         self.setWindowTitle('BallSelector')
 
-        self.map = Path.cwd() / r'SIDER\content\FDogg_BallServer\map_competitions.txt'
 
-
+        self.map = Path(r'E:\GAMES\Famous Dogg Base Game\SIDER\content\FDogg_BallServer\map_competitions.txt')
 
 
 
@@ -44,8 +40,10 @@ class BallSelector(QMainWindow, Ui_MainWindow):
 
 
         # Settings
-        self.setting_path = Path.cwd() / 'save/settings.json'
-        self.settings = settings(self.setting_path)
+
+        self.save_path = Path.home() / 'documents'/ 'config' / 'data.json'
+
+        self.settings = get_settings(self.save_path)
         self.current_selected_ball = self.settings.get('current_ball')
 
 
@@ -73,12 +71,12 @@ class BallSelector(QMainWindow, Ui_MainWindow):
                 current_index += 1
 
                 content = json.dumps({'current_ball': self.balls[current_index]})
-                self.setting_path.write_text(content)
+                self.save_path.write_text(content)
 
                 self.ball_img.setText(self.balls[current_index])
                 self.current_ball.setText(self.balls[current_index])
                 self.seen += 1
-                # self.ball_label.setText(f'{self.seen}/{len(self.balls)}')
+
 
 
         elif state == 'prev':
@@ -89,15 +87,29 @@ class BallSelector(QMainWindow, Ui_MainWindow):
                 current_index -= 1
 
                 content = json.dumps({'current_ball': self.balls[current_index]})
-                self.setting_path.write_text(content)
+                self.save_path.write_text(content)
 
                 self.ball_img.setText(self.balls[current_index])
                 self.current_ball.setText(self.balls[current_index])
                 self.seen -= 1
-                # self.ball_label.setText(f'{self.seen}/{len(self.balls)}')
+
 
 
 if __name__ == "__main__":
+    settings_dict = {
+        'current_ball': 'Puma Stellar Nitro Ultimate EPL 26-27'
+    }
+
+    save_path = Path.home() /'documents' /'config'
+
+
+    if not save_path.exists():
+        save_path.mkdir(exist_ok=True)
+        settings_str = json.dumps(settings_dict)
+        data_path = save_path / 'data.json'
+        data_path.write_text(settings_str)
+
+
     app = QApplication([])
 
     window = BallSelector()
