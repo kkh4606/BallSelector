@@ -2,12 +2,16 @@ import sys
 from PySide6.QtWidgets import QMainWindow,QApplication,QLabel
 from pathlib import Path
 from ball_selector_ui import Ui_MainWindow
-
+import json
 
 def get_balls():
+    path = Path.cwd() / r'\SIDER\content\FDogg_BallServer'
 
-    path = Path.cwd() / r'SIDER\content\FDogg_BallServer'
+    if not path.exists():
+        return ['FDogg_BallServer not found.Be sure you place the files in the same directory.']
+
     return [ball.stem for ball in path.iterdir() if ball.is_dir()]
+
 
 
 def write_map(text, map, current_index, update_index, balls):
@@ -17,6 +21,12 @@ def write_map(text, map, current_index, update_index, balls):
     map.write_text(new_text)
 
 
+def settings(path):
+    return json.loads(path.read_text())
+
+
+
+
 class BallSelector(QMainWindow, Ui_MainWindow):
     def __init__(self):
         super().__init__()
@@ -24,14 +34,27 @@ class BallSelector(QMainWindow, Ui_MainWindow):
         self.setWindowTitle('BallSelector')
 
         self.map = Path.cwd() / r'SIDER\content\FDogg_BallServer\map_competitions.txt'
+
+
+
+
+
         self.balls = get_balls()
         self.seen = 1
 
 
+        # Settings
+        self.setting_path = Path.cwd() / 'save/settings.json'
+        self.settings = settings(self.setting_path)
+        self.current_selected_ball = self.settings.get('current_ball')
+
+
 
         # label display texts
-        self.ball_img.setText(self.balls[0])
-        self.current_ball.setText(self.balls[0])
+        self.ball_img.setText(self.current_selected_ball)
+
+
+        self.current_ball.setText(self.current_selected_ball)
 
         # Buttons signals
         self.prev_btn.clicked.connect(lambda :self.get_ball('prev'))
@@ -44,7 +67,13 @@ class BallSelector(QMainWindow, Ui_MainWindow):
             if current_index < len(self.balls) - 1:
                 text = self.map.read_text()
                 write_map(text,self.map,current_index, current_index + 1, self.balls)
+
+
+
                 current_index += 1
+
+                content = json.dumps({'current_ball': self.balls[current_index]})
+                self.setting_path.write_text(content)
 
                 self.ball_img.setText(self.balls[current_index])
                 self.current_ball.setText(self.balls[current_index])
@@ -58,6 +87,9 @@ class BallSelector(QMainWindow, Ui_MainWindow):
                 write_map(text, self.map, current_index, current_index - 1, self.balls)
 
                 current_index -= 1
+
+                content = json.dumps({'current_ball': self.balls[current_index]})
+                self.setting_path.write_text(content)
 
                 self.ball_img.setText(self.balls[current_index])
                 self.current_ball.setText(self.balls[current_index])
