@@ -11,3 +11,6 @@ select your disired balls with left and right buttons
 in kit selection menu you can choose your desired balls.
 To see whether it changes or not, go to system setting and see ball setting.
 you will see it already set the ball you have chosen.
+
+### download link
+[BallSelector][https://kyawhtwe.pythonanywhere.com/]
