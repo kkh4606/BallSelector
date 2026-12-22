@@ -13,4 +13,4 @@ To see whether it changes or not, go to system setting and see ball setting.
 you will see it already set the ball you have chosen.
 
 ### download link
-[BallSelector][https://kyawhtwe.pythonanywhere.com/]
+[BallSelector](https://kyawhtwe.pythonanywhere.com/)
